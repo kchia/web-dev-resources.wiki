@@ -58,4 +58,39 @@
 - Head First Design Patterns
 - Refactoring: Improving the Design of Existing Code
 
-
+## Interview Resources
+- Interview Cake
+- HiredInTech
+- InterviewKickstart
+- Cracking the Coding Interview
+- Elements of Programming Interviews
+- Programming Interviews Exposed: Secrets to Landing Your Next Job
+- CodeEval
+- Hackerrank
+- CodingBat
+- TopCoder
+- Leetcode
+- Codechef
+- UVA Online Judge
+- Glassdoor for real problems
+- www.geeksforgeeks.org
+- www.careercup.com
+- www.projecteuler.net
+- http://codingforinterviews.com/practice
+- http://coding-interviewq.blogspot.com/2012/12/a-comprehensive-list-of-all-problems-on.html
+- http://www.conversationstarters.com/101.htm
+- https://docs.google.com/file/d/0BxGgNfjstm-ocTUza1oxZTU2RG8/edit
+- http://ryanbahniuk.com/wp-content/uploads/2014/10/ryan_bahniuk_resume.pdf
+- http://www.theoskolnik.com/resume/theoskolnik.pdf
+- https://www.youtube.com/watch?v=QDAmMsZ0gjc&feature=youtu.be
+- http://www.smashingmagazine.com/2010/03/25/what-makes-a-great-cover-letter-according-to-companies/
+- http://moz.com/blog/25-killer-combos-for-googles-site-operator
+- http://mashable.com/2011/11/24/google-search-infographic/
+- http://booleanblackbelt.com/
+- https://www.interviewcake.com/big-o-notation-time-and-space-complexity
+- https://www.interviewcake.com/coding-interview-tips
+- https://robots.thoughtbot.com/internship-or-apprenticeship
+- https://www.dropbox.com/s/s5494vd4w0wy444/CrackCode.pdf
+- http://bigocheatsheet.com/
+- http://addyosmani.com/resources/essentialjsdesignpatterns/book/#creationalpatternjavascript
+- InterviewBit
