@@ -42,6 +42,8 @@
 - egghead.io
 - developers.google.com
 - airpair, codementor, hackhands
+- edureka
+- AcademyX
 
 ## Books
 - The Effective Engineer (currently reading)
@@ -94,3 +96,31 @@
 - http://bigocheatsheet.com/
 - http://addyosmani.com/resources/essentialjsdesignpatterns/book/#creationalpatternjavascript
 - InterviewBit
+
+# JavaScript
+- http://www.thatjsdude.com/interview/#
+- http://www.toptal.com/javascript/interview-questions
+- https://www.codementor.io/javascript/tutorial/21-essential-javascript-tech-interview-practice-questions-answers
+- https://blog.udemy.com/javascript-interview-questions/
+- http://www.webgranth.com/javascript-interview-questions-answers-basic-advanced
+- https://medium.com/javascript-scene/10-interview-questions-every-javascript-developer-should-know-6fa6bdf5ad95#.ogbfuhe47
+- https://docs.google.com/spreadsheets/d/1vGEZRwaO_1L3hBlrF92NysZAb9IY40OzKytBINiNuco/edit#gid=0
+- https://github.com/johnpolacek/Front-end-Developer-Interview-Questions/blob/master/README.md
+- http://lucybain.com/blog/tags/interview-questions/
+
+# HTML5
+- http://www.toptal.com/html5/interview-questions
+- http://www.skilledup.com/articles/html-html5-interview-questions-answers
+- http://www.codeproject.com/Articles/702051/important-HTML-Interview-questions-with-answe
+- http://www.tutorialspoint.com/html5/html5_interview_questions.htm
+- http://www.webdevelopmenthelp.net/2013/04/html5-interview-questions.html
+- https://www.quora.com/For-an-interview-what-HTML5-CSS3-and-JS-concepts-should-I-master
+
+# CSS3
+- http://www.skilledup.com/articles/25-css-interview-questions-answers
+- https://css-tricks.com/interview-questions-css/
+- http://career.guru99.com/top-50-csscascading-style-sheet-interview-questions/
+- http://www.techrepublic.com/blog/software-engineer/css-interview-questions-and-answers/
+- http://www.toptal.com/css/interview-questions
+- http://www.tutorialspoint.com/css/css_interview_questions.htm
+- http://www.dotnetfunda.com/interviews/cat/18/css-3/
